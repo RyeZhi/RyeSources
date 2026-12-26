@@ -1,8 +1,8 @@
 # Comic Sources Sync & Health Status
 
-- **Last Sync**: `2026-12-26 22:57 UTC+8`
+- **Last Sync**: `2026-12-27 07:25 UTC+8`
 - **Total Deduplicated Sources**: `80`
-- **Health Summary**: ✅ OK `59` · ⚠️ WAF/限流 `7` · ❌ FAIL `7` · ⏭️ SKIP `7`
+- **Health Summary**: ✅ OK `58` · ⚠️ WAF/限流 `7` · ❌ FAIL `8` · ⏭️ SKIP `7`
 - **Upstream Counts**: `venera-configs` (33), `handahao` (64)
 - **CopyManga Live API Host**: `api.copy202601.com`
 
@@ -18,6 +18,7 @@
 - **51漫画** (`manga51` v1.2.0): 连接失败 (m.51manga.com): [Errno 111] Connection refused
 - **漫网** (`manwang` v1.2.0): 连接失败 (www.manwang.net): timed out
 - **六漫画** (`sixmh` v1.0.1): 连接失败 (www.liumanhua.com): [Errno -2] Name or service not known
+- **优酷漫画 (修复版)** (`ykmh` v1.0.7): HTTP 520 (www.ykmh.net)
 
 ## Full Source Index
 
@@ -99,7 +100,7 @@
 | W漫画 | `wmanhua` | `1.0.3` | ✅ OK | HTTP 200 (www.wmanhua.com) | `handahao` | - |
 | 紳士漫畫 | `wnacg` | `1.0.6` | ✅ OK | HTTP 200 (wn01.link) | `venera-configs` | - |
 | xkcd 中文 | `xkcd` | `1.0.2` | ✅ OK | HTTP 200 (xkcd.tw) | `handahao` | - |
-| 优酷漫画 (修复版) | `ykmh` | `1.0.7` | ✅ OK | HTTP 200 (www.ykmh.net) | `handahao` | - |
+| 优酷漫画 (修复版) | `ykmh` | `1.0.7` | ❌ FAIL | HTTP 520 (www.ykmh.net) | `handahao` | - |
 | 再漫画 | `zaimanhua` | `1.0.2` | ✅ OK | HTTP 200 (i.zaimanhua.com) | `handahao` | - |
 | 杂志迷 | `zazhimi` | `1.0.2` | ✅ OK | HTTP 200 (www.zazhimi.net) | `handahao` | - |
 | zero搬运网 | `zerobyw33` | `1.2.0` | ✅ OK | HTTP 200 (zerobyw.github.io) | `handahao` | - |
