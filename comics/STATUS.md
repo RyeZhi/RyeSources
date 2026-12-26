@@ -1,6 +1,6 @@
 # Comic Sources Sync Status
 
-- **Last Sync**: `2026-12-26 21:52 UTC+8`
+- **Last Sync**: `2026-12-26 22:05 UTC+8`
 - **Total Deduplicated Sources**: `81`
 - **Upstream Counts**: `venera-configs` (33), `handahao` (64)
 - **CopyManga Live API Host**: `api.copy202601.com`
