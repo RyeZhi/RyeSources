@@ -1,8 +1,8 @@
 # Comic Sources Sync & Health Status
 
-- **Last Sync**: `2026-12-26 22:43 UTC+8`
-- **Total Deduplicated Sources**: `81`
-- **Health Summary**: ✅ OK `55` · ⚠️ WAF/限流 `7` · ❌ FAIL `12` · ⏭️ SKIP `7`
+- **Last Sync**: `2026-12-26 22:57 UTC+8`
+- **Total Deduplicated Sources**: `80`
+- **Health Summary**: ✅ OK `59` · ⚠️ WAF/限流 `7` · ❌ FAIL `7` · ⏭️ SKIP `7`
 - **Upstream Counts**: `venera-configs` (33), `handahao` (64)
 - **CopyManga Live API Host**: `api.copy202601.com`
 
@@ -13,16 +13,11 @@
 ## Failed / Needs Attention
 - **古风漫画** (`GfmhApp` v1.3.0): 连接失败 (gfmh.app): [Errno -5] No address associated with hostname
 - **漫画柜** (`ManHuaGui` v1.2.1): 连接失败 (www.manhuagui.com): timed out
-- **《崩坏3》IP站** (`bh3` v1.0.2): 连接失败 (comic.bh3.com): timed out
 - **嗨皮漫画** (`happy` v1.0.0): 连接失败 (m.happymh.com): [Errno -5] No address associated with hostname
 - **栗子漫画** (`lizimh` v1.2.5): HTTP 404 (mh.lizimh.net)
 - **51漫画** (`manga51` v1.2.0): 连接失败 (m.51manga.com): [Errno 111] Connection refused
-- **漫画屋** (`manhuawu` v1.0.1): 连接失败 (www.mhua5.com): The read operation timed out
 - **漫网** (`manwang` v1.2.0): 连接失败 (www.manwang.net): timed out
-- **Picacg** (`picacg` v1.0.6): HTTP 400 (picaapi.picacomic.com)
-- **熱辣漫畫** (`relamanhua` v1.0.0): HTTP 404 (m.2024manga.com)
 - **六漫画** (`sixmh` v1.0.1): 连接失败 (www.liumanhua.com): [Errno -2] Name or service not known
-- **优酷漫画 (修复版)** (`ykmh` v1.0.7): HTTP 520 (www.ykmh.net)
 
 ## Full Source Index
 
@@ -33,7 +28,7 @@
 | 漫画柜 | `ManHuaGui` | `1.2.1` | ❌ FAIL | 连接失败 (www.manhuagui.com): timed out | `handahao` | - |
 | 百合会 | `baihehui` | `1.0.0` | ✅ OK | HTTP 200 (www.yamibo.com) | `handahao` | - |
 | 包子漫画 | `baozi` | `1.2.2` | ⚠️ WAF | HTTP 403 防护/限流 (www.baozimh.com) | `handahao` | - |
-| 《崩坏3》IP站 | `bh3` | `1.0.2` | ❌ FAIL | 连接失败 (comic.bh3.com): timed out | `handahao` | - |
+| 《崩坏3》IP站 | `bh3` | `1.0.2` | ✅ OK | HTTP 200 (comic.bh3.com) | `handahao` | - |
 | 嗶哩漫畫 | `bilimanga` | `1.3.1` | ✅ OK | HTTP 200 (www.bilimanga.net) | `handahao` | - |
 | CCC追漫台 | `ccc` | `1.0.1` | ⚠️ WAF | HTTP 403 防护/限流 (api.creative-comic.tw) | `handahao` | - |
 | カドコミ | `comic_walker` | `1.0.1` | ⚠️ WAF | HTTP 403 防护/限流 (mobileapp.comic-walker.com) | `handahao` | - |
@@ -75,7 +70,7 @@
 | 漫画人 | `manhuaren` | `1.0.1` | ✅ OK | HTTP 200 (www.manhuaren.com) | `handahao` | - |
 | 漫画社 | `manhuashe` | `1.0.2` | ✅ OK | HTTP 200 (www.311s.com) | `handahao` | - |
 | 香蕉漫画 | `manhuauo_banana_v2` | `1.0.3` | ⚠️ WAF | HTTP 403 防护/限流 (www.manhuauo.com) | `handahao` | - |
-| 漫画屋 | `manhuawu` | `1.0.1` | ❌ FAIL | 连接失败 (www.mhua5.com): The read operation timed out | `handahao` | - |
+| 漫画屋 | `manhuawu` | `1.0.1` | ✅ OK | HTTP 200 (www.mhua5.com) | `handahao` | - |
 | 漫蛙吧 | `manwaba` | `1.1.3` | ✅ OK | HTTP 200 (manwali.cc) | `handahao` | - |
 | 漫网 | `manwang` | `1.2.0` | ❌ FAIL | 连接失败 (www.manwang.net): timed out | `handahao` | - |
 | 漫画1234 | `mh1234` | `1.0.0` | ✅ OK | HTTP 200 (m.wmh1234.com) | `handahao` | - |
@@ -89,10 +84,9 @@
 | NamiComi 中文 | `namicomi` | `1.0.0` | ✅ OK | HTTP 200 (namicomi.com) | `handahao` | - |
 | nhentai | `nhentai` | `1.1.0` | ⚠️ WAF | HTTP 403 防护/限流 (nhentai.net) | `venera-configs` | - |
 | NoyManga | `noymanga` | `1.1.5` | ✅ OK | HTTP 200 (noymanga.com) | `handahao` | - |
-| Picacg | `picacg` | `1.0.6` | ❌ FAIL | HTTP 400 (picaapi.picacomic.com) | `venera-configs` | - |
+| Picacg | `picacg` | `1.0.6` | ✅ OK | HTTP 400 API 可达 (picaapi.picacomic.com) | `venera-configs` | - |
 | 腾讯动漫（正版） | `qq_comic_official_v1` | `1.0.3` | ✅ OK | HTTP 200 (m.ac.qq.com) | `handahao` | - |
 | Rawkuma | `rawkuma` | `1.1.0` | ⏭️ SKIP | 未提取到固定主域名 | `handahao` | - |
-| 熱辣漫畫 | `relamanhua` | `1.0.0` | ❌ FAIL | HTTP 404 (m.2024manga.com) | `handahao` | - |
 | 如漫画 | `rumanhua_fixed_v15` | `1.2.8` | ✅ OK | HTTP 200 (www.rumanhua2.com) | `handahao` | - |
 | SF漫画 | `sfacg_manhua` | `1.0.0` | ✅ OK | HTTP 200 (manhua.sfacg.com) | `handahao` | - |
 | 少年ジャンプ＋ | `shonen_jump_plus` | `1.2.0` | ✅ OK | HTTP 200 (shonenjumpplus.com) | `handahao` | - |
@@ -105,7 +99,7 @@
 | W漫画 | `wmanhua` | `1.0.3` | ✅ OK | HTTP 200 (www.wmanhua.com) | `handahao` | - |
 | 紳士漫畫 | `wnacg` | `1.0.6` | ✅ OK | HTTP 200 (wn01.link) | `venera-configs` | - |
 | xkcd 中文 | `xkcd` | `1.0.2` | ✅ OK | HTTP 200 (xkcd.tw) | `handahao` | - |
-| 优酷漫画 (修复版) | `ykmh` | `1.0.7` | ❌ FAIL | HTTP 520 (www.ykmh.net) | `handahao` | - |
+| 优酷漫画 (修复版) | `ykmh` | `1.0.7` | ✅ OK | HTTP 200 (www.ykmh.net) | `handahao` | - |
 | 再漫画 | `zaimanhua` | `1.0.2` | ✅ OK | HTTP 200 (i.zaimanhua.com) | `handahao` | - |
 | 杂志迷 | `zazhimi` | `1.0.2` | ✅ OK | HTTP 200 (www.zazhimi.net) | `handahao` | - |
 | zero搬运网 | `zerobyw33` | `1.2.0` | ✅ OK | HTTP 200 (zerobyw.github.io) | `handahao` | - |
