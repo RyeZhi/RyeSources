@@ -1,6 +1,6 @@
 # Comic Sources Sync & Health Status
 
-- **Last Sync**: `2026-12-27 13:49 UTC+8`
+- **Last Sync**: `2026-12-28 07:33 UTC+8`
 - **Total Deduplicated Sources**: `77`
 - **Health Summary**: ✅ OK `59` · ⚠️ WAF/限流 `9` · ❌ FAIL `2` · ⏭️ SKIP `7`
 - **Upstream Counts**: `venera-configs` (33), `handahao` (64), `venerax-enhanced(targeted)` (1)
@@ -22,7 +22,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 古风漫画 | `GfmhApp` | `1.3.0` | ❌ FAIL | 连接失败 (gfmh.app): [Errno -5] No address associated with hostname | `handahao` | - |
 | Komiic | `Komiic` | `1.0.8` | ✅ OK | HTTP 200 (komiic.cc) | `handahao` | - |
-| 漫画柜 | `ManHuaGui` | `2.0.1` | ✅ OK | HTTP 200 (www.manhuagui.com) | `venerax-enhanced` | targeted override -> v2.0.1 |
+| 漫画柜 | `ManHuaGui` | `2.0.1` | ⚠️ 机房限制 | 连接超时 (m.manhuagui.com，疑似云机房/地区限制) | `venerax-enhanced` | targeted override -> v2.0.1 |
 | 百合会 | `baihehui` | `1.0.0` | ✅ OK | HTTP 200 (www.yamibo.com) | `handahao` | - |
 | 包子漫画 | `baozi` | `1.2.2` | ⚠️ WAF | HTTP 403 防护/限流 (www.baozimh.com) | `handahao` | - |
 | 《崩坏3》IP站 | `bh3` | `1.0.2` | ✅ OK | HTTP 200 (comic.bh3.com) | `handahao` | - |
@@ -43,7 +43,7 @@
 | 飞翔漫画 | `ffppt` | `1.0.8` | ✅ OK | HTTP 200 (ffppt.com) | `handahao` | - |
 | GlobalComix 中文 | `globalcomix` | `1.0.0` | ✅ OK | HTTP 200 (globalcomix.com) | `handahao` | - |
 | GoDa漫画 | `goda` | `1.2.1` | ⏭️ SKIP | 未提取到固定主域名 | `handahao` | - |
-| 瓜子漫画 | `guazimanhua` | `1.0.4` | ⚠️ WAF | HTTP 403 防护/限流 (www.guazimanhua.com) | `handahao` | - |
+| 瓜子漫画 | `guazimanhua` | `1.0.4` | ✅ OK | HTTP 200 (www.guazimanhua.com) | `handahao` | - |
 | H-Comic | `hcomic` | `1.0.0` | ✅ OK | HTTP 200 (h-comic.com) | `venera-configs` | - |
 | 嬉皮漫畫 | `hipmh` | `1.0.1` | ✅ OK | HTTP 200 (m.hipmh.com) | `handahao` | - |
 | hitomi.la | `hitomi` | `1.1.2` | ✅ OK | HTTP 200 (hitomi.la) | `venera-configs` | - |
