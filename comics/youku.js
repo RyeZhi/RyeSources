@@ -4,7 +4,7 @@
 class YKMHSource extends ComicSource {
     name = "优酷漫画 (修复版)"
     key = "ykmh"
-    version = "1.0.7"
+    version = "1.0.8"
     minAppVersion = "1.4.0"
     url = "https://raw.githubusercontent.com/RyeZhi/RyeSources/main/comics/youku.js"
 
@@ -29,6 +29,29 @@ class YKMHSource extends ComicSource {
             'Accept-Language': 'zh-CN,zh;q=0.9',
             'Connection': 'keep-alive'
         };
+    }
+
+    async _fetchPage(url, headers) {
+        let res;
+        try {
+            res = await Network.get(url, headers);
+        } catch (error) {
+            if (!/connection (reset|closed)|unexpected eof/i.test(String(error))) throw error;
+            await new Promise((resolve) => setTimeout(resolve, 1000));
+            return Network.get(url, headers);
+        }
+        if ([502, 503, 504, 520, 522, 524].includes(res.status)) {
+            await new Promise((resolve) => setTimeout(resolve, 1000));
+            res = await Network.get(url, headers);
+            if (res.status >= 500) {
+                throw new Error(`优酷漫画站点暂时无法响应（HTTP ${res.status}），请稍后重试`);
+            }
+            return res;
+        }
+        if (res.status === 403 && typeof res.body === 'string' && res.body.indexOf('window.location.href') !== -1) {
+            res = await Network.get(url, headers);
+        }
+        return res;
     }
 
     _absoluteUrl(url, base) {
@@ -57,7 +80,7 @@ class YKMHSource extends ComicSource {
             title: "优酷漫画",
             type: "multiPartPage",
             load: async (page) => {
-                let res = await Network.get("https://www.ykmh.net", { headers: this.commonHeaders })
+                let res = await this._fetchPage("https://www.ykmh.net", this.commonHeaders)
                 if (res.status !== 200) {
                     if (res.body && res.body.includes("cloudflare")) throw "触发 Cloudflare 验证。请在内置浏览器中打开 https://www.ykmh.net/ 完成验证后再使用。";
                     throw `Invalid status code: ${res.status}`;
@@ -116,7 +139,7 @@ class YKMHSource extends ComicSource {
             let sort = options[1].split("-")[0] == 0 ? "" : "-";
             sort += options[0].split("-")[0];
             let url = (param === "" || param === undefined) ? `https://www.ykmh.net/list/${sort}/?page=${page}` : `https://www.ykmh.net/list/${param}/${sort}/${page}/`;
-            let res = await Network.get(url, { headers: this.commonHeaders });
+            let res = await this._fetchPage(url, this.commonHeaders);
             if (res.status !== 200) throw `Invalid status code: ${res.status}`;
             const parseComicsList = (html) => {
                 let comics = [];
@@ -141,7 +164,7 @@ class YKMHSource extends ComicSource {
         load: async (keyword, options, page) => {
             let encodedKeyword = encodeURIComponent(keyword);
             let url = page && page > 1 ? `https://www.ykmh.net/search/?keywords=${encodedKeyword}&page=${page}` : `https://www.ykmh.net/search/?keywords=${encodedKeyword}`;
-            let res = await Network.get(url, { headers: this.commonHeaders });
+            let res = await this._fetchPage(url, this.commonHeaders);
             if (res.status !== 200) throw `Request Error: ${res.status}`;
             const parseSearchResults = (html) => {
                 let comics = [];

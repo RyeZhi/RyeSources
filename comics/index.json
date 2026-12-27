@@ -15,7 +15,8 @@
     "name": "漫画柜",
     "fileName": "manhuagui.js",
     "key": "ManHuaGui",
-    "version": "1.2.1"
+    "version": "2.0.1",
+    "description": "搜索最长等待 30 秒，匿名连接中断后重试一次。站点持续超时仍会报错"
   },
   {
     "name": "百合会",
@@ -149,13 +150,6 @@
     "version": "1.0.4"
   },
   {
-    "name": "嗨皮漫画",
-    "fileName": "happy.js",
-    "key": "happy",
-    "version": "1.0.0",
-    "description": "中国大陆及日韩IP无法访问，遇到403可以尝试切换其他地区网络"
-  },
-  {
     "name": "H-Comic",
     "fileName": "hcomic.js",
     "key": "hcomic",
@@ -254,12 +248,6 @@
     "key": "manben",
     "version": "1.0.1",
     "description": "由 Keiyoushi 的 Mihon 扩展转换为 Venera 漫画源"
-  },
-  {
-    "name": "51漫画",
-    "fileName": "manga51.js",
-    "key": "manga51",
-    "version": "1.2.0"
   },
   {
     "name": "MangaDex",
@@ -419,13 +407,6 @@
     "version": "1.2.0"
   },
   {
-    "name": "六漫画",
-    "fileName": "sixmh.js",
-    "key": "sixmh",
-    "version": "1.0.1",
-    "description": "由 Keiyoushi 的 Mihon 扩展转换为 Venera 漫画源"
-  },
-  {
     "name": "サンデーうぇぶり",
     "fileName": "sunday_webry.js",
     "key": "sunday_webry",
@@ -481,7 +462,7 @@
     "name": "优酷漫画 (修复版)",
     "fileName": "youku.js",
     "key": "ykmh",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "name": "再漫画",

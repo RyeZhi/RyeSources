@@ -1,24 +1,20 @@
 # Comic Sources Sync & Health Status
 
-- **Last Sync**: `2026-12-27 07:25 UTC+8`
-- **Total Deduplicated Sources**: `80`
-- **Health Summary**: ✅ OK `58` · ⚠️ WAF/限流 `7` · ❌ FAIL `8` · ⏭️ SKIP `7`
-- **Upstream Counts**: `venera-configs` (33), `handahao` (64)
+- **Last Sync**: `2026-12-27 13:49 UTC+8`
+- **Total Deduplicated Sources**: `77`
+- **Health Summary**: ✅ OK `59` · ⚠️ WAF/限流 `9` · ❌ FAIL `2` · ⏭️ SKIP `7`
+- **Upstream Counts**: `venera-configs` (33), `handahao` (64), `venerax-enhanced(targeted)` (1)
 - **CopyManga Live API Host**: `api.copy202601.com`
 
 ## Self-Healing Patches Applied
+- `ManHuaGui`: targeted override from `venerax-enhanced` (v2.0.1)
 - `copy_manga`: defaultApiUrl: api.copy2000.online -> api.copy202601.com; refreshAppApi probe -> api.mangacopy.com; version: 1.7.2 -> 1.7.3
 - `copy_manga_multi_accounts`: defaultApiUrl: api.copy2000.online -> api.copy202601.com; refreshAppApi probe -> api.mangacopy.com; version: 1.4.1 -> 1.4.2
+- `ykmh`: add _fetchPage retry (520/cold-start cookie); fix explore Network.get headers; fix 2x Network.get headers; version: 1.0.7 -> 1.0.8
 
 ## Failed / Needs Attention
 - **古风漫画** (`GfmhApp` v1.3.0): 连接失败 (gfmh.app): [Errno -5] No address associated with hostname
-- **漫画柜** (`ManHuaGui` v1.2.1): 连接失败 (www.manhuagui.com): timed out
-- **嗨皮漫画** (`happy` v1.0.0): 连接失败 (m.happymh.com): [Errno -5] No address associated with hostname
-- **栗子漫画** (`lizimh` v1.2.5): HTTP 404 (mh.lizimh.net)
-- **51漫画** (`manga51` v1.2.0): 连接失败 (m.51manga.com): [Errno 111] Connection refused
 - **漫网** (`manwang` v1.2.0): 连接失败 (www.manwang.net): timed out
-- **六漫画** (`sixmh` v1.0.1): 连接失败 (www.liumanhua.com): [Errno -2] Name or service not known
-- **优酷漫画 (修复版)** (`ykmh` v1.0.7): HTTP 520 (www.ykmh.net)
 
 ## Full Source Index
 
@@ -26,7 +22,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 古风漫画 | `GfmhApp` | `1.3.0` | ❌ FAIL | 连接失败 (gfmh.app): [Errno -5] No address associated with hostname | `handahao` | - |
 | Komiic | `Komiic` | `1.0.8` | ✅ OK | HTTP 200 (komiic.cc) | `handahao` | - |
-| 漫画柜 | `ManHuaGui` | `1.2.1` | ❌ FAIL | 连接失败 (www.manhuagui.com): timed out | `handahao` | - |
+| 漫画柜 | `ManHuaGui` | `2.0.1` | ✅ OK | HTTP 200 (www.manhuagui.com) | `venerax-enhanced` | targeted override -> v2.0.1 |
 | 百合会 | `baihehui` | `1.0.0` | ✅ OK | HTTP 200 (www.yamibo.com) | `handahao` | - |
 | 包子漫画 | `baozi` | `1.2.2` | ⚠️ WAF | HTTP 403 防护/限流 (www.baozimh.com) | `handahao` | - |
 | 《崩坏3》IP站 | `bh3` | `1.0.2` | ✅ OK | HTTP 200 (comic.bh3.com) | `handahao` | - |
@@ -47,8 +43,7 @@
 | 飞翔漫画 | `ffppt` | `1.0.8` | ✅ OK | HTTP 200 (ffppt.com) | `handahao` | - |
 | GlobalComix 中文 | `globalcomix` | `1.0.0` | ✅ OK | HTTP 200 (globalcomix.com) | `handahao` | - |
 | GoDa漫画 | `goda` | `1.2.1` | ⏭️ SKIP | 未提取到固定主域名 | `handahao` | - |
-| 瓜子漫画 | `guazimanhua` | `1.0.4` | ✅ OK | HTTP 200 (www.guazimanhua.com) | `handahao` | - |
-| 嗨皮漫画 | `happy` | `1.0.0` | ❌ FAIL | 连接失败 (m.happymh.com): [Errno -5] No address associated with hostname | `venera-configs` | - |
+| 瓜子漫画 | `guazimanhua` | `1.0.4` | ⚠️ WAF | HTTP 403 防护/限流 (www.guazimanhua.com) | `handahao` | - |
 | H-Comic | `hcomic` | `1.0.0` | ✅ OK | HTTP 200 (h-comic.com) | `venera-configs` | - |
 | 嬉皮漫畫 | `hipmh` | `1.0.1` | ✅ OK | HTTP 200 (m.hipmh.com) | `handahao` | - |
 | hitomi.la | `hitomi` | `1.1.2` | ✅ OK | HTTP 200 (hitomi.la) | `venera-configs` | - |
@@ -63,9 +58,8 @@
 | 快看漫画 | `kuaikanmanhua` | `1.0.0` | ✅ OK | HTTP 200 (www.kuaikanmanhua.com) | `handahao` | - |
 | 来漫画（分流） | `laimanhua_split` | `1.2.1` | ✅ OK | HTTP 200 (www.laimanhua88.com) | `handahao` | - |
 | Lanraragi | `lanraragi` | `1.1.0` | ⏭️ SKIP | 自建服务（需用户填内网/私有地址） | `venera-configs` | - |
-| 栗子漫画 | `lizimh` | `1.2.5` | ❌ FAIL | HTTP 404 (mh.lizimh.net) | `handahao` | - |
+| 栗子漫画 | `lizimh` | `1.2.5` | ✅ OK | HTTP 200 API 健康 (mh.lizimh.net) | `handahao` | - |
 | 漫本 | `manben` | `1.0.1` | ✅ OK | HTTP 200 (www.manben.com) | `handahao` | - |
-| 51漫画 | `manga51` | `1.2.0` | ❌ FAIL | 连接失败 (m.51manga.com): [Errno 111] Connection refused | `handahao` | - |
 | MangaDex | `manga_dex` | `1.2.0` | ✅ OK | HTTP 200 (forums.mangadex.org) | `venera-configs` | - |
 | Mangabz | `mangabz` | `1.0.0` | ✅ OK | HTTP 200 (www.mangabz.com) | `handahao` | - |
 | 漫画人 | `manhuaren` | `1.0.1` | ✅ OK | HTTP 200 (www.manhuaren.com) | `handahao` | - |
@@ -91,7 +85,6 @@
 | 如漫画 | `rumanhua_fixed_v15` | `1.2.8` | ✅ OK | HTTP 200 (www.rumanhua2.com) | `handahao` | - |
 | SF漫画 | `sfacg_manhua` | `1.0.0` | ✅ OK | HTTP 200 (manhua.sfacg.com) | `handahao` | - |
 | 少年ジャンプ＋ | `shonen_jump_plus` | `1.2.0` | ✅ OK | HTTP 200 (shonenjumpplus.com) | `handahao` | - |
-| 六漫画 | `sixmh` | `1.0.1` | ❌ FAIL | 连接失败 (www.liumanhua.com): [Errno -2] Name or service not known | `handahao` | - |
 | サンデーうぇぶり | `sunday_webry` | `1.0.0` | ✅ OK | HTTP 200 (www.sunday-webry.com) | `handahao` | - |
 | 泰拉记事社 | `terrahistoricus` | `1.0.1` | ✅ OK | HTTP 200 (comic.hypergryph.com) | `handahao` | - |
 | Toomics 玩漫（繁中） | `toomics` | `1.0.0` | ✅ OK | HTTP 200 (global.toomics.com) | `handahao` | - |
@@ -100,7 +93,7 @@
 | W漫画 | `wmanhua` | `1.0.3` | ✅ OK | HTTP 200 (www.wmanhua.com) | `handahao` | - |
 | 紳士漫畫 | `wnacg` | `1.0.6` | ✅ OK | HTTP 200 (wn01.link) | `venera-configs` | - |
 | xkcd 中文 | `xkcd` | `1.0.2` | ✅ OK | HTTP 200 (xkcd.tw) | `handahao` | - |
-| 优酷漫画 (修复版) | `ykmh` | `1.0.7` | ❌ FAIL | HTTP 520 (www.ykmh.net) | `handahao` | - |
+| 优酷漫画 (修复版) | `ykmh` | `1.0.8` | ⚠️ CF/网关 | HTTP 520 Cloudflare 回源/出口限制 (m.ykmh.net，建议观察) | `handahao` | add _fetchPage retry (520/cold-start cookie) / fix explore Network.get headers / fix 2x Network.get headers / version: 1.0.7 -> 1.0.8 |
 | 再漫画 | `zaimanhua` | `1.0.2` | ✅ OK | HTTP 200 (i.zaimanhua.com) | `handahao` | - |
 | 杂志迷 | `zazhimi` | `1.0.2` | ✅ OK | HTTP 200 (www.zazhimi.net) | `handahao` | - |
 | zero搬运网 | `zerobyw33` | `1.2.0` | ✅ OK | HTTP 200 (zerobyw.github.io) | `handahao` | - |
