@@ -1,8 +1,8 @@
 # Comic Sources Sync & Health Status
 
-- **Last Sync**: `2026-12-28 07:33 UTC+8`
+- **Last Sync**: `2026-12-29 10:50 UTC+8`
 - **Total Deduplicated Sources**: `77`
-- **Health Summary**: ✅ OK `59` · ⚠️ WAF/限流 `9` · ❌ FAIL `2` · ⏭️ SKIP `7`
+- **Health Summary**: ✅ OK `57` · ⚠️ WAF/限流 `9` · ❌ FAIL `4` · ⏭️ SKIP `7`
 - **Upstream Counts**: `venera-configs` (33), `handahao` (64), `venerax-enhanced(targeted)` (1)
 - **CopyManga Live API Host**: `api.copy202601.com`
 
@@ -14,6 +14,8 @@
 
 ## Failed / Needs Attention
 - **古风漫画** (`GfmhApp` v1.3.0): 连接失败 (gfmh.app): [Errno -5] No address associated with hostname
+- **《崩坏3》IP站** (`bh3` v1.0.2): 连接失败 (comic.bh3.com): timed out
+- **Comic Fury 中文** (`comicfury` v1.0.0): 连接失败 (comicfury.com): timed out
 - **漫网** (`manwang` v1.2.0): 连接失败 (www.manwang.net): timed out
 
 ## Full Source Index
@@ -25,12 +27,12 @@
 | 漫画柜 | `ManHuaGui` | `2.0.1` | ⚠️ 机房限制 | 连接超时 (m.manhuagui.com，疑似云机房/地区限制) | `venerax-enhanced` | targeted override -> v2.0.1 |
 | 百合会 | `baihehui` | `1.0.0` | ✅ OK | HTTP 200 (www.yamibo.com) | `handahao` | - |
 | 包子漫画 | `baozi` | `1.2.2` | ⚠️ WAF | HTTP 403 防护/限流 (www.baozimh.com) | `handahao` | - |
-| 《崩坏3》IP站 | `bh3` | `1.0.2` | ✅ OK | HTTP 200 (comic.bh3.com) | `handahao` | - |
+| 《崩坏3》IP站 | `bh3` | `1.0.2` | ❌ FAIL | 连接失败 (comic.bh3.com): timed out | `handahao` | - |
 | 嗶哩漫畫 | `bilimanga` | `1.3.1` | ✅ OK | HTTP 200 (www.bilimanga.net) | `handahao` | - |
 | CCC追漫台 | `ccc` | `1.0.1` | ⚠️ WAF | HTTP 403 防护/限流 (api.creative-comic.tw) | `handahao` | - |
 | カドコミ | `comic_walker` | `1.0.1` | ⚠️ WAF | HTTP 403 防护/限流 (mobileapp.comic-walker.com) | `handahao` | - |
 | 無限動漫 | `comicabc` | `1.0.0` | ✅ OK | HTTP 200 (www.8comic.com) | `handahao` | - |
-| Comic Fury 中文 | `comicfury` | `1.0.0` | ✅ OK | HTTP 200 (comicfury.com) | `handahao` | - |
+| Comic Fury 中文 | `comicfury` | `1.0.0` | ❌ FAIL | 连接失败 (comicfury.com): timed out | `handahao` | - |
 | comick | `comick` | `1.2.0` | ✅ OK | HTTP 200 (comick.art) | `handahao` | - |
 | 拷贝漫画 | `copy_manga` | `1.7.3` | ✅ OK | HTTP 200 (api.copy202601.com) | `handahao` | defaultApiUrl: api.copy2000.online -> api.copy202601.com / refreshAppApi probe -> api.mangacopy.com / version: 1.7.2 -> 1.7.3 |
 | 拷贝漫画(多账号) | `copy_manga_multi_accounts` | `1.4.2` | ✅ OK | HTTP 200 (api.copy202601.com) | `venera-configs` | defaultApiUrl: api.copy2000.online -> api.copy202601.com / refreshAppApi probe -> api.mangacopy.com / version: 1.4.1 -> 1.4.2 |
