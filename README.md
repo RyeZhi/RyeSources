@@ -8,6 +8,6 @@ Auto-aggregated and deduplicated comic source index (Venera `.js` format).
 https://raw.githubusercontent.com/RyeZhi/RyeSources/main/comics/index.json
 ```
 
-- **Last Sync**: `2026-12-29 10:50 UTC+8`
-- **Total Sources**: `77` (✅ `57` · ⚠️ `9` · ❌ `4`)
+- **Last Sync**: `2026-12-30 09:13 UTC+8`
+- **Total Sources**: `77` (✅ `61` · ⚠️ `7` · ❌ `2`)
 - **Daily Health Report**: see [comics/STATUS.md](comics/STATUS.md)
