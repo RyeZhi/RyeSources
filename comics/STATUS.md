@@ -1,8 +1,8 @@
 # Comic Sources Sync & Health Status
 
-- **Last Sync**: `2026-12-31 08:56 UTC+8`
+- **Last Sync**: `2027-01-01 09:15 UTC+8`
 - **Total Deduplicated Sources**: `77`
-- **Health Summary**: ✅ OK `60` · ⚠️ WAF/限流 `8` · ❌ FAIL `2` · ⏭️ SKIP `7`
+- **Health Summary**: ✅ OK `59` · ⚠️ WAF/限流 `9` · ❌ FAIL `2` · ⏭️ SKIP `7`
 - **Upstream Counts**: `venera-configs` (33), `handahao` (64), `venerax-enhanced(targeted)` (1)
 - **CopyManga Live API Host**: `api.copy202601.com`
 
@@ -24,7 +24,7 @@
 | Komiic | `Komiic` | `1.0.8` | ✅ OK | HTTP 200 (komiic.cc) | `handahao` | - |
 | 漫画柜 | `ManHuaGui` | `2.0.1` | ⚠️ 机房限制 | 连接超时 (m.manhuagui.com，疑似云机房/地区限制) | `venerax-enhanced` | targeted override -> v2.0.1 |
 | 百合会 | `baihehui` | `1.0.0` | ✅ OK | HTTP 200 (www.yamibo.com) | `handahao` | - |
-| 包子漫画 | `baozi` | `1.2.2` | ⚠️ WAF | HTTP 403 防护/限流 (www.baozimh.com) | `handahao` | - |
+| 包子漫画 | `baozi` | `1.2.6` | ⚠️ WAF | HTTP 403 防护/限流 (www.baozimh.com) | `handahao` | - |
 | 《崩坏3》IP站 | `bh3` | `1.0.2` | ✅ OK | HTTP 200 (comic.bh3.com) | `handahao` | - |
 | 嗶哩漫畫 | `bilimanga` | `1.3.1` | ✅ OK | HTTP 200 (www.bilimanga.net) | `handahao` | - |
 | CCC追漫台 | `ccc` | `1.0.1` | ⚠️ WAF | HTTP 403 防护/限流 (api.creative-comic.tw) | `handahao` | - |
@@ -93,7 +93,7 @@
 | W漫画 | `wmanhua` | `1.0.3` | ✅ OK | HTTP 200 (www.wmanhua.com) | `handahao` | - |
 | 紳士漫畫 | `wnacg` | `1.0.6` | ✅ OK | HTTP 200 (wn01.link) | `venera-configs` | - |
 | xkcd 中文 | `xkcd` | `1.0.2` | ✅ OK | HTTP 200 (xkcd.tw) | `handahao` | - |
-| 优酷漫画 (修复版) | `ykmh` | `1.0.8` | ✅ OK | HTTP 200 (www.ykmh.net) | `handahao` | add _fetchPage retry (520/cold-start cookie) / fix explore Network.get headers / fix 2x Network.get headers / version: 1.0.7 -> 1.0.8 |
+| 优酷漫画 (修复版) | `ykmh` | `1.0.8` | ⚠️ WAF | HTTP 403 防护/限流 (www.ykmh.net) | `handahao` | add _fetchPage retry (520/cold-start cookie) / fix explore Network.get headers / fix 2x Network.get headers / version: 1.0.7 -> 1.0.8 |
 | 再漫画 | `zaimanhua` | `1.0.2` | ✅ OK | HTTP 200 (i.zaimanhua.com) | `handahao` | - |
 | 杂志迷 | `zazhimi` | `1.0.2` | ✅ OK | HTTP 200 (www.zazhimi.net) | `handahao` | - |
 | zero搬运网 | `zerobyw33` | `1.2.0` | ✅ OK | HTTP 200 (zerobyw.github.io) | `handahao` | - |
